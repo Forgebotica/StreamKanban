@@ -1,0 +1,8 @@
+# Release binaries are attached to GitHub Releases, never committed
+*.exe
+*.msi
+*.zip
+
+# Local working notes, not part of the published repo
+SETUP-CHECKLIST.md
+RELEASE-v0.1.0.md
