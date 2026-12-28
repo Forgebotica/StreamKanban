@@ -70,14 +70,14 @@ Every agent's system prompt is yours to edit, down to the CLI command that gets 
 
 Everything lives in one SQLite file on your machine. No account, no server, nothing leaves your disk. Back it up by copying the file.
 
-The database is in the app's user data folder (`%APPDATA%\StreamKanban`).
+The database is in the app's user data folder (`%APPDATA%\@control-center\desktop`).
 
 ## Known limitations
 
 - **Windows only.** No macOS or Linux build yet.
 - **Claude Code only.** More agents and environments are planned.
 - **The installer is unsigned** — see the note above.
-- **This is v0.1.** I built it for my own work and released it early.
+- **This is an early release.** I built it for my own work and am sharing it as it grows.
 
 ## Not open source
 
